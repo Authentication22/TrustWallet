@@ -1,0 +1,6 @@
+{
+  "name": "Trust Wallet",
+  "description": "A secured wallet console with 12-word mnemonic import/generation, secure transactions, and Firebase Firestore integration to manage wallet addresses, balances, and history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

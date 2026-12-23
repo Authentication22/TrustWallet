@@ -1,0 +1,25 @@
+{
+  "entities": {
+    "Wallet": {
+      "title": "Wallet",
+      "description": "Represents a simulated cryptocurrency wallet synchronized with Firebase.",
+      "type": "object",
+      "properties": {
+        "mnemonic": { "type": "string", "description": "The 12-word seed phrase" },
+        "walletId": { "type": "string", "description": "The unique hashed ID of the mnemonic" },
+        "createdAt": { "type": "integer", "description": "The timestamp of creation" },
+        "balances": { "type": "object", "description": "The current coin balances" },
+        "addresses": { "type": "object", "description": "The derived blockchain addresses" },
+        "transactions": { "type": "array", "description": "Simulated transactions history" },
+        "name": { "type": "string", "description": "The wallet display name" }
+      },
+      "required": ["mnemonic", "walletId", "createdAt", "balances", "addresses", "transactions"]
+    }
+  },
+  "firestore": {
+    "simulated_wallets/{walletId}": {
+      "schema": "Wallet",
+      "description": "Stores user-simulated wallets securely mapped by walletId."
+    }
+  }
+}
